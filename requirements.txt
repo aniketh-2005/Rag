@@ -1,0 +1,10 @@
+chromadb>=0.4.22
+langchain>=0.1.0
+langchain-community>=0.0.20
+sentence-transformers>=2.2.0
+numpy
+groq
+streamlit
+PyPDF2
+python-docx
+pandas
